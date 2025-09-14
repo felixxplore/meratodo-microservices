@@ -1,0 +1,93 @@
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "com.meratodo.user_service.grpc";
+option java_outer_classname = "UserProto";
+
+service UserService {
+  rpc FindByEmail (FindByEmailRequest) returns (UserResponse);
+  rpc SaveUser (SaveUserRequest) returns (UserResponse);
+  rpc UpdateUser (UpdateUserRequest) returns (UserResponse);
+  rpc FindById (FindByIdRequest) returns (UserResponse);
+}
+
+message FindByEmailRequest {
+  string email = 1;
+}
+
+message FindByIdRequest {
+  int64 id = 1;
+}
+
+message SaveUserRequest {
+  string name = 1;
+  string email = 2;
+  string password = 3;
+  string avatarUrl = 4;
+  string role = 5;
+  bool emailVerified = 6;
+  bool twoStepVerificationEnabled = 7;
+  int32 failedLoginAttempts = 8;
+  int64 lockedUntil = 9;
+}
+
+message UpdateUserRequest {
+  int64 id = 1;
+  string name = 2;
+  string email = 3;
+  string password = 4;
+  string avatarUrl = 5;
+  string role = 6;
+  bool emailVerified = 7;
+  bool twoStepVerificationEnabled = 8;
+  int32 failedLoginAttempts = 9;
+  int64 lockedUntil = 10;
+}
+
+message UserResponse {
+  int64 id = 1;
+  string name = 2;
+  string email = 3;
+  string password = 4;
+  string avatarUrl = 5;
+  string role = 6;
+  bool emailVerified = 7;
+  bool twoStepVerificationEnabled = 8;
+  int32 failedLoginAttempts = 9;
+  int64 lockedUntil = 10;
+}
+//service UserService {
+//        rpc ExistsByEmail(EmailRequest) returns (ExistsResponse);
+//        rpc FindByEmail(EmailRequest) returns (UserResponse);
+//        rpc SaveUser(UserRequest) returns (UserResponse);
+//}
+//
+//message EmailRequest {
+//       string email = 1;
+//   }
+//
+//   message ExistsResponse {
+//       bool exists = 1;
+//   }
+//
+//   message UserRequest {
+//       string id = 1;
+//       string name = 2;
+//       string email = 3;
+//       string password = 4;
+//       bool emailVerified = 5;
+//       int32 failedLoginAttempts = 6;
+//       int64 lockedUntil = 7;
+//       bool twoStepVerificationEnabled = 8;
+//   }
+//
+//   message UserResponse {
+//       string id = 1;
+//       string name = 2;
+//       string email = 3;
+//       string password = 4;
+//       bool emailVerified = 5;
+//       int32 failedLoginAttempts = 6;
+//       int64 lockedUntil = 7;
+//       bool twoStepVerificationEnabled = 8;
+//   }

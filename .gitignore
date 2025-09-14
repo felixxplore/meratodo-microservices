@@ -15,3 +15,8 @@ mvnw.cmd
 
 # Databases (local)
 *.db
+
+auth-service/.env
+auth-service/src/main/resources/keys/
+notification-service/.env
+user-service/.env
