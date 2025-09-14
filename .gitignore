@@ -1,0 +1,17 @@
+# Java/Spring
+target/
+*.class
+*.jar
+*.war
+*.ear
+.idea/
+*.iml
+.mvn/
+mvnw
+mvnw.cmd
+
+# Logs
+*.log
+
+# Databases (local)
+*.db
