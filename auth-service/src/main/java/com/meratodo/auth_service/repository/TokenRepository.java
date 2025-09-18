@@ -11,7 +11,7 @@ import java.util.Optional;
 @Repository
 public interface TokenRepository extends JpaRepository<Token, Long> {
 
-  Optional<Token>  findByTokenAndType(String toke, TokenType type);
+  Token  findByTokenAndType(String toke, TokenType type);
   List<Token> findByEmailAndType(String email, TokenType type);
 
 }

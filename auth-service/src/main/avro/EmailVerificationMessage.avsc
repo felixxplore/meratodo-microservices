@@ -1,0 +1,9 @@
+{
+  "type": "record",
+  "name": "EmailVerificationMessage",
+  "namespace": "com.meratodo.common.dto",
+  "fields": [
+     {"name": "email", "type": "string"},
+    {"name": "verificationToken", "type": "string"}
+   ]
+}

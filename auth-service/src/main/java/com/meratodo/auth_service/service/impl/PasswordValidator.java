@@ -1,4 +1,4 @@
-package com.meratodo.auth_service.service;
+package com.meratodo.auth_service.service.impl;
 
 public class PasswordValidator {
     public static void validate(String password){

@@ -1,11 +1,9 @@
 package com.meratodo.auth_service.dto;
 
-
 import lombok.Data;
 
 @Data
-public class UserRegistrationDTO {
-    private String name;
+public class PasswordResetRequest {
     private String email;
-    private String password;
+    private String newPassword;
 }
